@@ -1,7 +1,7 @@
 # Benav Labs
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/209560790?s=400&u=0ca372ccc4d483a39a386826114f1fd0907fda60&v=4" alt="Benav Labs Logo" width="120" />
+  <img src="https://avatars.githubusercontent.com/u/209560790?s=400&u=7929498fa8cbb7e5f114b0231d40fb776fc95878&v=4" alt="Benav Labs Logo" width="120" />
   <p>We build open source tools to make your life easier.</p>
   
   [Website](https://benav.io) · [Discord](https://discord.com/invite/TEmPs22gqB) · [GitHub](https://github.com/benavlabs)
